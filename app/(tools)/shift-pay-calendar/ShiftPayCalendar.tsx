@@ -73,6 +73,11 @@ export function ShiftPayCalendar() {
           />
           상시 5인 이상 사업장 (연장·야간·휴일 가산 적용)
         </label>
+        <p className="text-xs text-gray-500 leading-relaxed">
+          시급 기본값은 2026년 최저임금(10,320원)입니다. 2027년 최저임금은 10,700원이며, 실제 적용되는
+          통상 시급을 입력하세요. 시급과 사업장 설정을 바꾸면 기록한 모든 월의 급여가 다시 계산됩니다.
+          월별 기록을 보존하려면 해당 월의 CSV를 먼저 내려받으세요. 새로고침하면 기록이 사라집니다.
+        </p>
       </div>
       <section aria-label="근무 달력" className="space-y-3">
         <div className="flex items-center justify-between">
@@ -156,6 +161,10 @@ export function ShiftPayCalendar() {
             onChange={(value) => setDraft({ ...draft, breakMinutes: value })}
           />
         </div>
+        <p className="text-xs text-gray-500 leading-relaxed">
+          무급 휴게 기본값 60분은 예시입니다. 실제 무급 휴게시간을 입력하세요. 쉬지 않았다면 0분을
+          입력합니다. 법정 휴게시간은 자동 적용되지 않습니다.
+        </p>
         <label className="flex items-center gap-2 text-sm">
           <input
             type="checkbox"
@@ -220,7 +229,8 @@ export function ShiftPayCalendar() {
             ))}
           </dl>
           <p className="text-xs text-gray-500">
-            주휴·유급휴일 자체 임금, 세금·보험료 제외. 새로고침하면 기록이 사라집니다.
+            주휴·유급휴일 자체 임금, 세금·보험료 제외. CSV에는 선택한 월의 현재 설정 기준 예상액만
+            저장되며, 다른 월은 각각 내려받아야 합니다. 새로고침하면 기록이 사라집니다.
           </p>
           <Button
             variant="outline"
