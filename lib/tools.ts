@@ -43,7 +43,7 @@ export const TOOLS: ToolMeta[] = [
   { href: '/unemployment', label: '실업급여 계산기', category: 'salary-tax', keywords: ['실업', '구직급여'] },
   { href: '/income-tax', label: '종합소득세 계산기', category: 'salary-tax', keywords: ['종소세', '소득세'] },
   { href: '/vat', label: '부가세(VAT) 계산기', category: 'salary-tax', keywords: ['부가가치세', '세금계산서'] },
-  { href: '/freelancer-tax', label: '프리랜서 세금 계산기 (3.3%)', category: 'salary-tax', keywords: ['프리랜서', '원천징수', '3.3'] },
+  { href: '/freelancer-tax', label: '프리랜서 세금 계산기 (3.3%·2.2%)', category: 'salary-tax', keywords: ['프리랜서', '원천징수', '3.3', '2.2', '2027'] },
 
   { href: '/shift-pay-calendar', label: '교대근무 급여 달력', category: 'salary-tax', badge: 'NEW', keywords: ['교대근무', '근무표', '알바급여', '야간수당', '휴일수당', '급여달력'] },
   { href: '/resignation-compare', label: '퇴사일 비교표', category: 'salary-tax', badge: 'NEW', keywords: ['퇴사일', '퇴직일비교', '연차정산', '퇴직금비교'] },
