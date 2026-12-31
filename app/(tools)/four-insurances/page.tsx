@@ -25,7 +25,7 @@ const FAQ = [
   { q: '사업주도 같은 금액을 내나요?', a: '국민연금·건강보험은 사업주도 동일 비율을 부담합니다. 고용보험은 사업주가 고용안정 등 항목으로 조금 더 냅니다. 산재보험은 전액 사업주 부담입니다.' },
   { q: '국민연금 상한이 있나요?', a: '네. 기준소득월액 상한이 있어, 그 이상 급여라도 국민연금 보험료는 더 오르지 않습니다.' },
   {"q":"4대보험료는 세금 계산에서 빠지나요?","a":"네. 국민연금 납부액은 소득공제, 건강·장기요양·고용보험료는 특별소득공제 대상이라 전액 과세표준에서 빠집니다. 보험료가 오르면 소득세는 조금 줄어드는 상쇄 효과가 있습니다."},
-  {"q":"2027년 4대보험료는 얼마나 오르나요?","a":"국민연금 근로자 부담률은 4.75%에서 5%로, 장기요양보험료율은 건강보험료 대비 13.14%에서 13.90%(소득 대비 0.9994%)로 인상됩니다. 건강보험료율은 7.19%로 동결됩니다. 고용노동부는 2026년 12월 29일 국무회의 의결 결과 2027년 1월 1일부터 고용보험 근로자 실업급여 부담률이 0.9%에서 1.0%로 오른다고 발표했습니다. 월 보수 300만 원, 건강보험료 107,850원이 동일하고 새 고용보험 요율이 적용된다고 가정하면 두 확정 인상분은 약 8,320원, 고용보험은 3,000원 증가해 합계 월 약 11,320원입니다. 실제 공제액은 가입·부과 기준과 적용 시점에 따라 달라지며, 현재 계산기는 2026년 요율 기준입니다."},
+  {"q":"2027년 4대보험료는 얼마나 오르나요?","a":"국민연금 근로자 부담률은 4.75%에서 5%로, 장기요양보험료율은 건강보험료 대비 13.14%에서 13.90%(소득 대비 0.9994%)로 인상됩니다. 건강보험료율은 7.19%로 동결됩니다. 2027년 1월 1일부터 일반 근로자의 고용보험 실업급여 부담률은 0.9%에서 1.0%로 오릅니다(대통령령 제37053호, 2026년 12월 31일 공포). 고용보험 가입 근로자의 월 보수 300만 원과 건강보험료 107,850원이 동일하면 국민연금·장기요양보험 증가분은 약 8,320원, 고용보험은 3,000원 증가해 합계 월 약 11,320원입니다. 실제 공제액은 가입·부과 기준과 적용 시점에 따라 달라지며, 현재 계산기는 2026년 요율 기준입니다."},
   {"q":"건강보험 정산이 뭔가요? 4월에 왜 많이 빠지죠?","a":"회사는 전년도 보수를 기준으로 보험료를 매기고, 다음 해 4월에 실제 전년 소득으로 다시 계산해 차액을 정산합니다. 전년에 연봉이 올랐거나 상여가 많았다면 4월 급여에서 추가 보험료가 빠집니다."},
   {"q":"회사가 4대보험을 안 들어줘요.","a":"근로자 1명 이상 사업장은 4대보험 가입이 의무입니다. 미가입은 사업주 과태료 대상이고, 근로자는 근로복지공단이나 국민연금공단에 '사실관계 확인 신청'으로 소급 가입을 요구할 수 있습니다."},
 ]
@@ -34,7 +34,7 @@ export default function FourInsurancesPage() {
   return (
     <ToolShell title="4대보험 계산기" description="2026년 요율 기준으로 월 급여의 4대보험 근로자 부담액을 계산합니다. 2027년 변경 사항은 아래 안내를 확인하세요." breadcrumb="연봉·세금" current="/four-insurances">
       <FourInsurancesCalculator />
-      <p className="mt-4 text-sm text-gray-600 dark:text-gray-300">2027년 보험료 변경 안내: <a className="underline" href="/guide/social-insurance-2027">2027년 4대보험 요율 가이드</a> · <a className="underline" href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795800&amp;pWise=main&amp;pWiseMain=T2_2&amp;pWiseMinistry=ministryNews&amp;repCode=A00001" target="_blank" rel="noopener noreferrer">고용노동부 12월 29일 발표</a></p>
+      <p className="mt-4 text-sm text-gray-600 dark:text-gray-300">2027년 보험료 변경 안내: <a className="underline" href="/guide/social-insurance-2027">2027년 4대보험 요율 가이드</a> · <a className="underline" href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795800&amp;pWise=main&amp;pWiseMain=T2_2&amp;pWiseMinistry=ministryNews&amp;repCode=A00001" target="_blank" rel="noopener noreferrer">고용노동부 12월 29일 발표</a> · <a className="underline" href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=293683" target="_blank" rel="noopener noreferrer">12월 31일 공포 시행령(제37053호)</a></p>
       <ToolGuide sections={GUIDE} />
       <FaqSection items={FAQ} />
     </ToolShell>
