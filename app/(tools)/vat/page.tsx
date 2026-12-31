@@ -208,11 +208,11 @@ export default function VatPage() {
                   <p>
                     세금계산서는 원칙적으로 재화나 용역의 공급시기에 발급합니다.
                     월합계 세금계산서 등 법에서 정한 경우에는 공급일이 속하는 달의 다음 달 10일까지 발급할 수 있습니다.
-                    그 10일이 토요일이나 공휴일이면 바로 다음 영업일까지입니다.
+                    2027년 1월 1일부터 그 10일이 토요일·일요일, 공휴일(대체공휴일 포함) 또는 노동절이면 다음 영업일까지입니다.
                     법정 발급시기를 넘겼더라도 공급시기가 속하는 과세기간의 부가가치세 확정신고기한까지 발급하면 발급자에게 공급가액의 1%, 그 기한까지 발급하지 않으면 원칙적으로 2%의 가산세가 적용됩니다.
                   </p>
                   <p className="mt-1">
-                    <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017629659" className="underline">부가가치세법 제34조</a>
+                    <a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292755" className="underline">부가가치세법 제34조</a>
                     {' · '}
                     <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7786&amp;mi=2464" className="underline">국세청 가산세 안내</a>
                   </p>
