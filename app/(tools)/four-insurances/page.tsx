@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ToolShell } from '@/components/ToolShell'
 import { ToolGuide } from '@/components/ToolGuide'
@@ -34,7 +35,7 @@ export default function FourInsurancesPage() {
   return (
     <ToolShell title="4대보험 계산기" description="2026년 요율 기준으로 월 급여의 4대보험 근로자 부담액을 계산합니다. 2027년 변경 사항은 아래 안내를 확인하세요." breadcrumb="연봉·세금" current="/four-insurances">
       <FourInsurancesCalculator />
-      <p className="mt-4 text-sm text-gray-600 dark:text-gray-300">2027년 보험료 변경 안내: <a className="underline" href="/guide/social-insurance-2027">2027년 4대보험 요율 가이드</a> · <a className="underline" href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795800&amp;pWise=main&amp;pWiseMain=T2_2&amp;pWiseMinistry=ministryNews&amp;repCode=A00001" target="_blank" rel="noopener noreferrer">고용노동부 12월 29일 발표</a> · <a className="underline" href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=293683" target="_blank" rel="noopener noreferrer">12월 31일 공포 시행령(제37053호)</a></p>
+      <p className="mt-4 text-sm text-gray-600 dark:text-gray-300">2027년 보험료 변경 안내: <Link className="underline" href="/guide/social-insurance-2027">2027년 4대보험 요율 가이드</Link> · <a className="underline" href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795800&amp;pWise=main&amp;pWiseMain=T2_2&amp;pWiseMinistry=ministryNews&amp;repCode=A00001" target="_blank" rel="noopener noreferrer">고용노동부 12월 29일 발표</a> · <a className="underline" href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=293683" target="_blank" rel="noopener noreferrer">12월 31일 공포 시행령(제37053호)</a></p>
       <ToolGuide sections={GUIDE} />
       <FaqSection items={FAQ} />
     </ToolShell>
